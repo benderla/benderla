@@ -22,3 +22,7 @@ Each project documents its scope and verification steps.
 
 The previously listed archived architecture repository could not be verified
 through the connected account.
+
+## Reproducible demo
+
+The [network scoring and monitoring guide](https://github.com/benderla/network-attack-detection/blob/main/docs/synthetic-integration-validation.md) shows how to run the synthetic validation workflow. Results are synthetic. Live production performance remains unverified.
