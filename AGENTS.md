@@ -24,3 +24,8 @@ Keep the portfolio README accurate and links to owned projects valid. Use docume
 ## Skill source
 
 See `docs/agents/pocock-source.md` for the pinned upstream revision and installation scope.
+
+## Closeout
+
+- Reference the issue in the PR without auto-closing it when main verification is required.
+- Close the issue after the main checks pass. Record the exact commit and run link.
