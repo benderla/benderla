@@ -14,9 +14,8 @@ Use a single domain context. See `docs/agents/domain.md`.
 
 - Read the README and relevant existing docs before changing anything.
 - Read the applicable `.agents/skills/<name>/SKILL.md` and follow its process. Record which skills actually ran and any steps that could not run.
-- Use `grill-with-docs` for unresolved design decisions, `to-spec` for agreed requirements, and `to-tickets` for small testable issues when those skills are available.
-- Use `implement`, `tdd`, and `code-review` for behavior changes. Agree on public test boundaries before writing tests. Use `diagnosing-bugs` for reproducible defects.
-- Use `pr` for pull request evidence and `handoff` for unfinished work. Use `retro` when reviewing a completed session.
+- Use `writing-for-agents` for instruction changes and `code-review` to check standards and the requested scope.
+- Use `pr` for pull request evidence and `handoff` for unfinished work. Use the linked project repos for application changes.
 - Keep changes small. Run relevant checks and report exact commands and outcomes. Never claim unrun checks passed.
 - Keep secrets and sensitive data out of issues, logs, and commits.
 
